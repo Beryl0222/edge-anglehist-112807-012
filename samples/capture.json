@@ -56,6 +56,17 @@
       "axial_buckets"
     ]
   ],
+  "cell_groups": {
+    "raw": [
+      0,
+      1,
+      2
+    ],
+    "aggregate": [
+      0,
+      3
+    ]
+  },
   "tensors": [
     "samples",
     "axial_buckets",
