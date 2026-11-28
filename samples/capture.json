@@ -1,0 +1,65 @@
+{
+  "old_zero": 0,
+  "new_zero": 0.125,
+  "old_spaces": {
+    "axis": [
+      0,
+      0.125,
+      0.25,
+      0.375,
+      0.5
+    ]
+  },
+  "query_spaces": {
+    "model": [
+      0,
+      0.11,
+      0.22,
+      0.35,
+      0.49,
+      0.62,
+      0.75,
+      0.87,
+      1
+    ]
+  },
+  "cells_per_read": 2,
+  "events": [
+    [
+      "ingest",
+      "directed",
+      "samples"
+    ],
+    [
+      "ingest",
+      "axial",
+      "axial_buckets"
+    ],
+    [
+      "compare",
+      0
+    ],
+    [
+      "change-zero",
+      0.125
+    ],
+    [
+      "compare",
+      1
+    ],
+    [
+      "backward",
+      "samples"
+    ],
+    [
+      "backward",
+      "axial_buckets"
+    ]
+  ],
+  "tensors": [
+    "samples",
+    "axial_buckets",
+    "templates",
+    "upstream"
+  ]
+}
